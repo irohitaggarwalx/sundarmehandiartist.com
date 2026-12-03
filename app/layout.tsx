@@ -33,7 +33,7 @@ export const viewport: Viewport = {
 };
 
 const siteUrl = "https://www.sundarmehandiartist.com";
-const ogImage = `${siteUrl}/images/og/sundar-mehandi-og.png`;
+const ogImage = `${siteUrl}/images/og/sundar-mehandi-og.jpg`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
