@@ -1,3 +1,4 @@
+
 "use client";
 
 import React, { useState, useEffect } from "react";
@@ -74,11 +75,12 @@ export default function DesignGallery({ onSelectImage }: DesignGalleryProps) {
         <div className="section-head">
           <div className="kicker">02 — The design archive</div>
           <h2>
-            Find your <em>pattern.</em>
+            Explore mehndi <em>designs.</em>
           </h2>
           <p>
-            Explore the collection. Select a style to filter the gallery,
-            then tap any design to view it in detail.
+            Explore bridal, Arabic, Rajasthani, floral and minimalist
+            mehndi designs by Sundar Mehandi Artist in Sri Ganganagar.
+            Find inspiration for weddings, engagements and special occasions.
           </p>
         </div>
 
@@ -162,4 +164,3 @@ export default function DesignGallery({ onSelectImage }: DesignGalleryProps) {
     </section>
   );
 }
-
