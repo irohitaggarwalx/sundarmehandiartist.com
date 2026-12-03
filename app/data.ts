@@ -1,3 +1,4 @@
+
 export interface DesignItem {
   id: number;
   kind: string;
@@ -58,7 +59,7 @@ export const GALLERY_DESIGNS: DesignItem[] = [
   {
     id: 1,
     kind: "bridal",
-    alt: "Full bridal mehndi with dense traditional detailing",
+    alt: "Detailed full-hand bridal mehndi design with intricate traditional henna patterns",
     src: "/images/mehndi/mehndi-1.webp",
     category: "01 · Bridal",
     title: "The Royal Bride"
@@ -66,7 +67,7 @@ export const GALLERY_DESIGNS: DesignItem[] = [
   {
     id: 2,
     kind: "arabic",
-    alt: "Arabic floral mehndi with flowing vines",
+    alt: "Arabic mehndi design featuring flowing floral vines and elegant patterns",
     src: "/images/mehndi/mehndi-2.webp",
     category: "02 · Arabic",
     title: "Floral Flow"
@@ -74,7 +75,7 @@ export const GALLERY_DESIGNS: DesignItem[] = [
   {
     id: 3,
     kind: "minimal",
-    alt: "Minimal floral hand mehndi design",
+    alt: "Minimal mehndi design with delicate floral details on the hand",
     src: "/images/mehndi/mehndi-3.webp",
     category: "03 · Minimal",
     title: "Quiet Grace"
@@ -82,7 +83,7 @@ export const GALLERY_DESIGNS: DesignItem[] = [
   {
     id: 4,
     kind: "rajasthani",
-    alt: "Rajasthani mehndi with traditional motifs",
+    alt: "Traditional Rajasthani mehndi design with intricate heritage-inspired motifs",
     src: "/images/mehndi/mehndi-4.webp",
     category: "04 · Rajasthani",
     title: "Royal Heritage"
@@ -90,7 +91,7 @@ export const GALLERY_DESIGNS: DesignItem[] = [
   {
     id: 5,
     kind: "floral",
-    alt: "Floral henna with flower and leaf details",
+    alt: "Floral henna design with detailed flower and leafy patterns",
     src: "/images/mehndi/mehndi-5.webp",
     category: "05 · Floral",
     title: "Garden Whispers"
@@ -98,7 +99,7 @@ export const GALLERY_DESIGNS: DesignItem[] = [
   {
     id: 6,
     kind: "mandala",
-    alt: "Mandala henna pattern on hand",
+    alt: "Intricate circular mandala mehndi pattern on the hand",
     src: "/images/mehndi/mehndi-6.webp",
     category: "06 · Mandala",
     title: "Circle of Beauty"
@@ -106,7 +107,7 @@ export const GALLERY_DESIGNS: DesignItem[] = [
   {
     id: 7,
     kind: "backhand",
-    alt: "Back hand mehndi pattern",
+    alt: "Decorative backhand mehndi design with detailed henna patterns",
     src: "/images/mehndi/mehndi-7.webp",
     category: "07 · Back hand",
     title: "Backhand Bloom"
@@ -114,7 +115,7 @@ export const GALLERY_DESIGNS: DesignItem[] = [
   {
     id: 8,
     kind: "bridal",
-    alt: "Intricate bridal henna pattern",
+    alt: "Intricate bridal henna artwork with detailed traditional patterns",
     src: "/images/mehndi/mehndi-8.webp",
     category: "08 · Bridal",
     title: "The Heirloom"
@@ -192,11 +193,11 @@ export const STORY_SCENES: StorySceneItem[] = [
     description: "From the first line to the last blessing, your bridal story is drawn in fine detail — with traditional motifs, meaningful moments and the names of two hearts.",
     photo1: {
       src: "/images/mehndi/mehndi-1.webp",
-      alt: "Intricate traditional bridal mehndi on both hands",
+      alt: "Detailed bridal mehndi covering both hands with traditional henna patterns",
     },
     photo2: {
       src: "/images/mehndi/mehndi-4.webp",
-      alt: "Traditional mehndi artwork with detailed motifs",
+      alt: "Rajasthani-inspired mehndi artwork with intricate traditional motifs",
     },
     countText: "01 — 05",
   },
@@ -209,11 +210,11 @@ export const STORY_SCENES: StorySceneItem[] = [
     description: "Bright mornings, loud music and laughter. Playful designs that keep up with the dancing.",
     photo1: {
       src: "/images/mehndi/mehndi-1.webp",
-      alt: "Full bridal mehndi with dense traditional detailing",
+      alt: "Traditional full-hand bridal mehndi with detailed henna patterns",
     },
     photo2: {
       src: "/images/mehndi/mehndi-2.webp",
-      alt: "Arabic floral mehndi with flowing vines",
+      alt: "Arabic floral mehndi with flowing vines and decorative details",
     },
     countText: "02 — 05",
   },
@@ -225,11 +226,11 @@ export const STORY_SCENES: StorySceneItem[] = [
     description: "From family gatherings to festive evenings, little details of henna make every celebration feel special.",
     photo1: {
       src: "/images/mehndi/mehndi-3.webp",
-      alt: "Minimal floral hand mehndi design",
+      alt: "Delicate minimal floral mehndi design on the hand",
     },
     photo2: {
       src: "/images/mehndi/mehndi-4.webp",
-      alt: "Rajasthani mehndi with traditional motifs",
+      alt: "Traditional Rajasthani mehndi featuring heritage-inspired motifs",
     },
     countText: "03 — 05",
   },
@@ -241,11 +242,11 @@ export const STORY_SCENES: StorySceneItem[] = [
     description: "Beautiful patterns, happy hands and moments shared with friends — made for every kind of get-together.",
     photo1: {
       src: "/images/mehndi/mehndi-5.webp",
-      alt: "Floral henna with flower and leaf details",
+      alt: "Floral henna artwork with detailed flowers and leafy patterns",
     },
     photo2: {
       src: "/images/mehndi/mehndi-6.webp",
-      alt: "Mandala henna pattern on hand",
+      alt: "Detailed circular mandala henna pattern on the hand",
     },
     countText: "04 — 05",
   },
@@ -258,32 +259,32 @@ export const STORY_SCENES: StorySceneItem[] = [
     description: "Honouring the rituals that bring families together, with thoughtful designs made for meaningful moments.",
     photo1: {
       src: "/images/mehndi/mehndi-7.webp",
-      alt: "Back hand mehndi pattern",
+      alt: "Decorative backhand mehndi design with intricate henna detailing",
     },
     photo2: {
       src: "/images/mehndi/mehndi-8.webp",
-      alt: "Intricate bridal henna pattern",
+      alt: "Intricate bridal henna artwork with traditional decorative patterns",
     },
     countText: "05 — 05",
   },
 ];
 
 export const MOMENTS_LANE_1: MomentItem[] = [
-  { src: "/images/mehndi/mehndi-1.webp", alt: "Full bridal mehndi with dense traditional detailing" },
-  { src: "/images/mehndi/mehndi-2.webp", alt: "Arabic floral mehndi with flowing vines" },
-  { src: "/images/mehndi/mehndi-3.webp", alt: "Minimal floral hand mehndi design" },
-  { src: "/images/mehndi/mehndi-4.webp", alt: "Rajasthani mehndi with traditional motifs" },
-  { src: "/images/mehndi/mehndi-5.webp", alt: "Floral henna with flower and leaf details" },
-  { src: "/images/mehndi/mehndi-6.webp", alt: "Mandala henna pattern on hand" },
+  { src: "/images/mehndi/mehndi-1.webp", alt: "Full-hand bridal mehndi with intricate traditional henna patterns" },
+  { src: "/images/mehndi/mehndi-2.webp", alt: "Arabic floral mehndi design with flowing vine patterns" },
+  { src: "/images/mehndi/mehndi-3.webp", alt: "Minimal hand mehndi design with delicate floral details" },
+  { src: "/images/mehndi/mehndi-4.webp", alt: "Traditional Rajasthani mehndi with heritage-inspired motifs" },
+  { src: "/images/mehndi/mehndi-5.webp", alt: "Floral henna artwork with flowers and leafy details" },
+  { src: "/images/mehndi/mehndi-6.webp", alt: "Intricate circular mandala mehndi pattern on the hand" },
 ];
 
 export const MOMENTS_LANE_2: MomentItem[] = [
-  { src: "/images/mehndi/mehndi-7.webp", alt: "Back hand mehndi pattern" },
-  { src: "/images/mehndi/mehndi-8.webp", alt: "Intricate bridal henna pattern" },
-  { src: "/images/mehndi/mehndi-2.webp", alt: "Floral mehndi design detail" },
-  { src: "/images/mehndi/mehndi-5.webp", alt: "Floral henna with flower and leaf details" },
-  { src: "/images/mehndi/mehndi-3.webp", alt: "Minimal floral hand mehndi design" },
-  { src: "/images/mehndi/mehndi-4.webp", alt: "Rajasthani mehndi with traditional motifs" },
+  { src: "/images/mehndi/mehndi-7.webp", alt: "Decorative backhand mehndi pattern with detailed henna artwork" },
+  { src: "/images/mehndi/mehndi-8.webp", alt: "Detailed bridal henna design with traditional patterns" },
+  { src: "/images/mehndi/mehndi-2.webp", alt: "Close-up of a flowing floral Arabic mehndi design" },
+  { src: "/images/mehndi/mehndi-5.webp", alt: "Detailed floral henna design with flower and leaf patterns" },
+  { src: "/images/mehndi/mehndi-3.webp", alt: "Simple minimal floral mehndi design on the hand" },
+  { src: "/images/mehndi/mehndi-4.webp", alt: "Rajasthani-style mehndi artwork with traditional motifs" },
 ];
 
 export const WHY_CHOOSE_ITEMS: WhyChooseItem[] = [
