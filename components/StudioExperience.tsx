@@ -1,3 +1,4 @@
+
 import React from "react";
 import { EXPERIENCE_ITEMS } from "@/app/data";
 
@@ -7,10 +8,13 @@ export default function StudioExperience() {
       <div className="section-head reveal">
         <div className="kicker">04 — The studio experience</div>
         <h2>
-          Made around <em>you.</em>
+          Your moments, <em>our artistry.</em>
         </h2>
         <p>
-          Personalised artistry for the moments you want to remember forever.
+          Discover personalised mehndi artistry by Sundar Mehandi Artist
+          in Sri Ganganagar. From bridal celebrations and wedding events
+          to festive gatherings, enjoy thoughtful designs created around
+          your style and special moments.
         </p>
       </div>
 
