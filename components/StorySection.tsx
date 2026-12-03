@@ -1,3 +1,4 @@
+
 import React from "react";
 import { IconArrowUpRight, IconAsterisk } from "./Icons";
 
@@ -18,21 +19,27 @@ export default function StorySection() {
 
       <div className="story-copy reveal">
         <div className="kicker">01 — The artist&apos;s signature</div>
+
         <h2>
-          Every line
+          Bridal mehndi
           <br />
           holds a <em>memory.</em>
         </h2>
+
         <p>
-          Mehndi is more than a beautiful pattern. It is celebration,
-          heritage, and a little piece of art you carry with you. Explore a
-          collection of traditional and modern styles, each chosen to make
-          your special moments feel unforgettable.
+          At Sundar Mehandi Artist in Sri Ganganagar, mehndi is more
+          than a beautiful pattern. It is celebration, heritage, and
+          a little piece of art you carry with you. Discover traditional
+          Rajasthani, Arabic and modern mehndi designs crafted for
+          weddings and special occasions.
         </p>
+
         <p>
-          From full bridal coverage to a delicate everyday motif, the design
-          begins with your story.
+          From intricate bridal mehndi covering hands and feet to
+          delicate everyday designs, every creation begins with
+          your story.
         </p>
+
         <a className="btn" href="#booking">
           Create your moment <IconArrowUpRight size={13} />
         </a>
