@@ -1,0 +1,15 @@
+export { default as NailspotHeader } from "./NailspotHeader";
+export { default as NailspotHero } from "./NailspotHero";
+export { default as NailspotAbout } from "./NailspotAbout";
+export { default as NailspotTrust } from "./NailspotTrust";
+export { default as NailspotServices } from "./NailspotServices";
+export { default as NailspotWhy } from "./NailspotWhy";
+export { default as NailspotGallery } from "./NailspotGallery";
+export { default as NailspotBooking } from "./NailspotBooking";
+export { default as NailspotReviews } from "./NailspotReviews";
+export { default as NailspotContact } from "./NailspotContact";
+export { default as NailspotFinale } from "./NailspotFinale";
+export { default as NailspotFooter } from "./NailspotFooter";
+export { default as NailspotViewer } from "./NailspotViewer";
+export { NailArtSvg, NailDuo } from "./NailArtSvg";
+export * from "./data";
