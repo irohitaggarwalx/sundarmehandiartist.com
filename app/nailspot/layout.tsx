@@ -1,48 +1,71 @@
+
 import type { Metadata } from "next";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sundarmehandi.com";
+const siteUrl = "https://www.sundarmehandiartist.com";
+const pageUrl = `${siteUrl}/nailspot`;
+const ogImage = `${siteUrl}/images/og/nailspot-og.png`;
 
 export const metadata: Metadata = {
-  title: "NailSpot by Pinku | Luxury Nail Art, Extensions & Bridal Nails",
+  title:
+    "NailSpot by Pinku | Nail Art & Nail Extensions in Sri Ganganagar",
+
   description:
-    "Bespoke nail art, gel nail extensions, acrylic sets, and bridal nails crafted with high-fashion precision and salon-grade care by Pinku in Sri Ganganagar.",
+    "Discover premium nail extensions, gel polish, creative nail art, manicures and nail care at NailSpot by Pinku in Sri Ganganagar, Rajasthan. Book your appointment.",
+
   keywords: [
     "NailSpot by Pinku",
-    "Nail Art Studio",
+    "Nail Art Studio Sri Ganganagar",
+    "Nail Extensions Sri Ganganagar",
     "Gel Nail Extensions",
     "Acrylic Nails",
     "Bridal Nails",
     "Chrome Nails",
     "French Manicure",
-    "Best Nail Artist in Sri Ganganagar",
+    "Nail Artist Sri Ganganagar",
     "Pinku Nail Artist",
+    "Nail Care and Treatment",
   ],
+
   alternates: {
     canonical: "/nailspot",
   },
+
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: `${siteUrl}/nailspot`,
+    url: pageUrl,
     siteName: "NailSpot by Pinku",
-    title: "NailSpot by Pinku | Luxury Nail Art, Extensions & Bridal Nails",
+
+    title:
+      "NailSpot by Pinku | Nail Art & Nail Extensions in Sri Ganganagar",
+
     description:
-      "Bespoke nail art, gel extensions, and custom bridal sets crafted with salon-grade care and high-fashion precision.",
+      "Nail extensions, creative nail art, gel polish and premium nail care in Sri Ganganagar. Book your appointment at NailSpot by Pinku.",
+
     images: [
       {
-        url: "/images/nailspot/nail-1.png",
-        width: 1000,
-        height: 600,
-        alt: "NailSpot by Pinku Studio Logo and Nail Art",
+        url: ogImage,
+        width: 1659,
+        height: 905,
+        alt: "NailSpot by Pinku - Premium Nail Art and Nail Extensions",
       },
     ],
   },
+
   twitter: {
     card: "summary_large_image",
-    title: "NailSpot by Pinku | Luxury Nail Art, Extensions & Bridal Nails",
+
+    title: "NailSpot by Pinku | Nail Art & Nail Extensions",
+
     description:
-      "Bespoke nail art, gel extensions, and custom bridal sets crafted with salon-grade care and high-fashion precision.",
-    images: ["/images/nailspot/nail-1.png"],
+      "Premium nail art, extensions and nail care in Sri Ganganagar.",
+
+    images: [
+      {
+        url: ogImage,
+        alt: "NailSpot by Pinku promotional banner",
+      },
+    ],
   },
 };
 
