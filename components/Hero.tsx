@@ -1,3 +1,4 @@
+
 "use client";
 
 import React, { useEffect, useRef } from "react";
@@ -22,6 +23,7 @@ export default function Hero() {
         requestAnimationFrame(() => {
           ticking = false;
           const y = window.scrollY;
+
           // When scrolled past hero, skip updates completely
           if (y > window.innerHeight * 1.15) return;
 
@@ -41,6 +43,7 @@ export default function Hero() {
   return (
     <header className="hero" id="home">
       <div className="hero-grid" />
+
       <div className="hero-scene" id="scene" ref={sceneRef}>
         <div className="scene-floor" />
         <div className="arch" />
@@ -50,25 +53,35 @@ export default function Hero() {
       </div>
 
       <div className="hero-copy">
-        <div className="eyebrow">Henna artistry · Crafted with soul</div>
+        <div className="eyebrow">
+          Henna artistry · Crafted with soul
+        </div>
+
         <h1>
-          Where art
+          Bridal mehndi
           <br />
           becomes <em>tradition.</em>
         </h1>
+
         <p>
-          From a bride&apos;s first mehndi moment to the smallest floral
-          detail — discover hand-drawn designs made to become part of your
-          story.
+          Discover beautiful bridal, Arabic and traditional Rajasthani
+          mehndi by Sundar Mehandi Artist in Sri Ganganagar.
+          Hand-drawn designs crafted for weddings, celebrations
+          and unforgettable moments.
         </p>
+
         <a className="btn" href="#designs">
           Explore the designs <IconArrowUpRight size={13} />
         </a>
       </div>
 
-      <div className="hero-meta">BRIDAL · ARABIC · RAJASTHANI · MINIMAL</div>
+      <div className="hero-meta">
+        BRIDAL · ARABIC · RAJASTHANI · MINIMAL
+      </div>
+
       <div className="scroll-cue">
-        <IconArrowDown size={11} style={{ marginRight: "6px" }} /> Scroll into the art
+        <IconArrowDown size={11} style={{ marginRight: "6px" }} />
+        Scroll into the art
       </div>
     </header>
   );
