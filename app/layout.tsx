@@ -1,3 +1,4 @@
+
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, DM_Sans, Manrope } from "next/font/google";
 import { SecurityGuard, JsonLd, SmoothScroll } from "@/components";
@@ -31,8 +32,8 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-
 const siteUrl = "https://www.sundarmehandiartist.com";
+const ogImage = `${siteUrl}/images/og/sundar-mehandi-og.png`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -90,13 +91,13 @@ export const metadata: Metadata = {
     title:
       "Bridal Mehndi Artist in Sri Ganganagar | Sundar Mehandi Artist",
     description:
-      "Beautiful bridal, Arabic and traditional mehndi artistry in Sri Ganganagar and nearby areas. Explore our portfolio and enquire about wedding bookings.",
+      "Bridal, wedding, party and custom mehndi designs in Sri Ganganagar, Rajasthan. Studio appointments and home service by Sundar Mehandi Artist.",
     images: [
       {
-        url: "/images/mehndi/mehndi-1.webp",
-        width: 1200,
-        height: 630,
-        alt: "Bridal Mehndi Art by Sundar Mehandi Artist",
+        url: ogImage,
+        width: 1677,
+        height: 938,
+        alt: "Sundar Mehandi Artist - Bridal and Wedding Mehndi in Sri Ganganagar",
       },
     ],
   },
@@ -106,8 +107,13 @@ export const metadata: Metadata = {
     title:
       "Bridal Mehndi Artist in Sri Ganganagar | Sundar Mehandi Artist",
     description:
-      "Explore bridal, engagement and traditional mehndi designs in Sri Ganganagar.",
-    images: ["/images/mehndi/mehndi-1.webp"],
+      "Bridal, wedding, party and custom mehndi designs in Sri Ganganagar. Studio appointments and home service.",
+    images: [
+      {
+        url: ogImage,
+        alt: "Sundar Mehandi Artist promotional banner",
+      },
+    ],
   },
 
   robots: {
