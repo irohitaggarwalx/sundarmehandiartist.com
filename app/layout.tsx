@@ -31,67 +31,85 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sundarmehandi.com";
+
+const siteUrl = "https://www.sundarmehandiartist.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+
   title: {
-    default: "Sundar Mehandi Artist | Best Bridal Mehndi & Nail Studio",
-    template: "%s | Sundar Mehandi Artist & NailSpot",
+    default:
+      "Bridal Mehndi Artist in Sri Ganganagar | Sundar Mehandi Artist",
+    template: "%s | Sundar Mehandi Artist",
   },
+
   description:
-    "Exquisite hand-drawn bridal, arabic, and traditional mehndi designs by Sundar Mehandi Artist & luxury nail extensions by NailSpot by Pinku. Book appointments for weddings and special occasions.",
+    "Discover beautiful bridal, engagement, Arabic and traditional Rajasthani mehndi by Sundar Mehandi Artist in Sri Ganganagar. Serving nearby cities with studio and home-visit bookings. Enquire for wedding and festival events.",
+
   keywords: [
     "Sundar Mehandi Artist",
-    "Bridal Mehndi Artist",
-    "Best Mehndi Artist in Sri Ganganagar",
-    "Arabic Mehndi Design",
-    "Rajasthani Mehndi",
+    "Bridal Mehndi Artist Sri Ganganagar",
+    "Mehndi Artist Sri Ganganagar",
+    "Mehndi Artist Hanumangarh",
+    "Mehndi Artist Anupgarh",
+    "Mehndi Artist Suratgarh",
+    "Bridal Mehndi Rajasthan",
+    "Arabic Mehndi Designs",
+    "Rajasthani Mehndi Designs",
+    "Engagement Mehndi",
+    "Wedding Guest Mehndi",
+    "Karwa Chauth Mehndi",
+    "Festival Mehndi",
     "NailSpot by Pinku",
-    "Nail Extensions",
-    "Bridal Nails",
-    "Gel Nail Art",
-    "Wedding Henna Artist",
-    "Indian Mehndi Studio",
+    "Nail Extensions Sri Ganganagar",
   ],
+
   authors: [
     { name: "Sundar Mehandi Artist" },
     { name: "NailSpot by Pinku" },
   ],
+
   creator: "Sundar Mehandi Artist",
-  publisher: "Sundar Mehandi Artist & NailSpot",
+  publisher: "Sundar Mehandi Artist",
+
   formatDetection: {
     email: false,
     address: true,
     telephone: true,
   },
+
   alternates: {
     canonical: "/",
   },
+
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: siteUrl,
-    siteName: "Sundar Mehandi Artist & NailSpot",
-    title: "Sundar Mehandi Artist | Best Bridal Mehndi & Nail Studio",
+    siteName: "Sundar Mehandi Artist",
+    title:
+      "Bridal Mehndi Artist in Sri Ganganagar | Sundar Mehandi Artist",
     description:
-      "Hand-drawn bridal mehndi and luxury nail studio. Explore design gallery, styles, wedding celebrations, and book appointments via WhatsApp.",
+      "Beautiful bridal, Arabic and traditional mehndi artistry in Sri Ganganagar and nearby areas. Explore our portfolio and enquire about wedding bookings.",
     images: [
       {
         url: "/images/mehndi/mehndi-1.webp",
         width: 1200,
         height: 630,
-        alt: "Sundar Mehandi Artist Bridal Mehndi Artistry",
+        alt: "Bridal Mehndi Art by Sundar Mehandi Artist",
       },
     ],
   },
+
   twitter: {
     card: "summary_large_image",
-    title: "Sundar Mehandi Artist | Best Bridal Mehndi & Nail Studio",
+    title:
+      "Bridal Mehndi Artist in Sri Ganganagar | Sundar Mehandi Artist",
     description:
-      "Hand-drawn bridal mehndi and luxury nail studio. Explore design gallery and book appointments.",
+      "Explore bridal, engagement and traditional mehndi designs in Sri Ganganagar.",
     images: ["/images/mehndi/mehndi-1.webp"],
   },
+
   robots: {
     index: true,
     follow: true,
