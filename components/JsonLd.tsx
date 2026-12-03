@@ -1,17 +1,21 @@
+
 import React from "react";
 
 export default function JsonLd() {
+  const siteUrl = "https://www.sundarmehandiartist.com";
+
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "BeautySalon",
-        "@id": "https://sundarmehandi.com/#mehndi",
+        "@id": `${siteUrl}/#mehndi`,
+        url: siteUrl,
         name: "Sundar Mehandi Artist",
         alternateName: "Sundar Mehndi Studio",
         description:
-          "Professional bridal, arabic, and traditional mehndi artistry for weddings, celebrations, and festive occasions.",
-        image: "https://sundarmehandi.com/images/mehndi/mehndi-1.webp",
+          "Professional bridal, Arabic, and traditional mehndi artistry for weddings, celebrations, and festive occasions in Sri Ganganagar and nearby areas.",
+        image: `${siteUrl}/images/mehndi/mehndi-1.webp`,
         telephone: "+919877331708",
         priceRange: "₹₹",
         currenciesAccepted: "INR",
@@ -96,11 +100,12 @@ export default function JsonLd() {
       },
       {
         "@type": "NailSalon",
-        "@id": "https://sundarmehandi.com/#nailspot",
+        "@id": `${siteUrl}/#nailspot`,
+        url: `${siteUrl}/nailspot`,
         name: "NailSpot by Pinku",
         description:
           "Luxury nail studio specializing in gel nail extensions, acrylic nails, bridal nail art, chrome finishes, and bespoke manicures.",
-        image: "https://sundarmehandi.com/images/nailspot/nail-1.png",
+        image: `${siteUrl}/images/nailspot/nail-1.png`,
         telephone: "+919877331708",
         priceRange: "₹₹",
         currenciesAccepted: "INR",
@@ -117,6 +122,22 @@ export default function JsonLd() {
           latitude: "29.9218388",
           longitude: "73.8763",
         },
+        openingHoursSpecification: [
+          {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday",
+            ],
+            opens: "10:00",
+            closes: "20:00",
+          },
+        ],
         aggregateRating: {
           "@type": "AggregateRating",
           ratingValue: "4.95",
