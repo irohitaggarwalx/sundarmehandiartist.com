@@ -1,3 +1,4 @@
+
 import React from "react";
 import { STYLE_CATEGORIES } from "@/app/data";
 
@@ -7,11 +8,14 @@ export default function StylesSection() {
       <div className="section-head reveal">
         <div className="kicker">03 — Choose your artistry</div>
         <h2>
-          Styles for every <em>occasion.</em>
+          Mehndi styles for every <em>occasion.</em>
         </h2>
         <p>
-          From traditional full-hand work to modern, delicate accents —
-          discover the style that feels like you.
+          Explore beautiful bridal, Arabic, minimal and traditional
+          Rajasthani mehndi designs by Sundar Mehandi Artist in
+          Sri Ganganagar. From intricate full-hand patterns to
+          delicate modern accents, find the perfect style for
+          weddings, engagements and special celebrations.
         </p>
       </div>
 
