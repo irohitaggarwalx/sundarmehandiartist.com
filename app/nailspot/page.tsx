@@ -4,8 +4,11 @@ import React, { useEffect } from "react";
 import Script from "next/script";
 import "./nailspot.css";
 import { IconArrowLeft, IconArrowRight } from "@/components/Icons";
+import { SALON } from "@/components/nailspot/data";
 
 const MEHNDI_STUDIO_URL = "/";
+const topStripItems = SALON.gallery.filter((_, i) => i % 2 === 0);
+const bottomStripItems = SALON.gallery.filter((_, i) => i % 2 !== 0);
 
 export default function NailspotPage() {
   useEffect(() => {
@@ -93,7 +96,7 @@ export default function NailspotPage() {
           className="nailspot-mobile-switch"
           aria-label="Explore Sundar Mehandi Artist"
         >
-          <span>Mehndi</span>
+          <span>Mehandi</span>
           <IconArrowRight size={10} />
         </a>
         <button
@@ -363,14 +366,86 @@ export default function NailspotPage() {
           >
             <div className="strip-wrap strip-top">
               <div className="strip-track">
-                <div className="strip one" />
-                <div className="strip one-clone" aria-hidden="true" />
+                <div className="strip one">
+                  {topStripItems.map((item, idx) => (
+                    <button
+                      key={`top-${idx}`}
+                      type="button"
+                      tabIndex={-1}
+                      data-title={item.title}
+                      aria-label={`View ${item.title}, ${item.cat}`}
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={item.image}
+                        alt={item.title}
+                        loading="eager"
+                        decoding="async"
+                      />
+                    </button>
+                  ))}
+                </div>
+                <div className="strip one-clone" aria-hidden="true">
+                  {topStripItems.map((item, idx) => (
+                    <button
+                      key={`top-c-${idx}`}
+                      type="button"
+                      tabIndex={-1}
+                      data-title={item.title}
+                      aria-label={`View ${item.title}, ${item.cat}`}
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={item.image}
+                        alt={item.title}
+                        loading="eager"
+                        decoding="async"
+                      />
+                    </button>
+                  ))}
+                </div>
               </div>
             </div>
             <div className="strip-wrap strip-bottom">
               <div className="strip-track reverse">
-                <div className="strip two" />
-                <div className="strip two-clone" aria-hidden="true" />
+                <div className="strip two">
+                  {bottomStripItems.map((item, idx) => (
+                    <button
+                      key={`bot-${idx}`}
+                      type="button"
+                      tabIndex={-1}
+                      data-title={item.title}
+                      aria-label={`View ${item.title}, ${item.cat}`}
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={item.image}
+                        alt={item.title}
+                        loading="eager"
+                        decoding="async"
+                      />
+                    </button>
+                  ))}
+                </div>
+                <div className="strip two-clone" aria-hidden="true">
+                  {bottomStripItems.map((item, idx) => (
+                    <button
+                      key={`bot-c-${idx}`}
+                      type="button"
+                      tabIndex={-1}
+                      data-title={item.title}
+                      aria-label={`View ${item.title}, ${item.cat}`}
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={item.image}
+                        alt={item.title}
+                        loading="eager"
+                        decoding="async"
+                      />
+                    </button>
+                  ))}
+                </div>
               </div>
             </div>
           </div>

@@ -213,39 +213,27 @@ for (const [cat, items] of Object.entries(extraGallery)) {
     SALON.gallery.push({title, cat, image:"", art, layout:i%3, tall:[1.05,1.2,.95,1.15,1][i%5]});
   });
 }
-SALON.gallery.forEach((g, i) => {
+SALON.gallery.forEach((g) => {
   g.node = el("button", {type:"button", class:"tile", "aria-label":`View ${g.title}, ${g.cat}`},
     el("span", {class:"photo unveil"}, pic(g.image, g.art, g.layout, g.tall, `${g.title}, ${g.cat}`)),
     el("span", {class:"cap"}, g.title, el("small", {text:g.cat})));
   g.node.onclick = () => open(visible.indexOf(g));
   masonry.append(g.node);
-  const t = el("button", {type:"button", tabindex:"-1"}, pic(g.image, g.art, g.layout, .8, ""));
-  t.onclick = () => { visible = SALON.gallery.slice(); open(i); visibleReset(); };
-  $(i % 2 ? ".strip.two" : ".strip.one").append(t);
 });
 
-// Clone items for seamless, gap-free infinite marquee
-[
-  [".strip.one", ".strip.one-clone"],
-  [".strip.two", ".strip.two-clone"]
-].forEach(([srcSel, cloneSel]) => {
-  const src = $(srcSel), clone = $(cloneSel);
-  if (src && clone) {
-    src.querySelectorAll("button").forEach(btn => {
-      const c = btn.cloneNode(true);
-      c.onclick = btn.onclick;
-      clone.append(c);
-    });
+// Bind click handlers to pre-rendered marquee buttons for seamless viewer integration
+$$(".gallery-marquee button").forEach(btn => {
+  const title = btn.getAttribute("data-title");
+  if (title) {
+    const idx = SALON.gallery.findIndex(g => g.title === title);
+    if (idx > -1) {
+      btn.onclick = () => {
+        visible = SALON.gallery.slice();
+        open(idx);
+        visibleReset();
+      };
+    }
   }
-});
-// Ensure marquee animation calculates track width & runs immediately on mobile load
-requestAnimationFrame(() => {
-  $$(".strip-track").forEach(tr => {
-    tr.style.animationPlayState = "running";
-    tr.style.animation = "none";
-    void tr.offsetWidth;
-    tr.style.animation = "";
-  });
 });
 const moreBtn = el("button", {type:"button", class:"btn ghost", text:"View more"});
 moreBtn.style.margin = "32px auto 0";

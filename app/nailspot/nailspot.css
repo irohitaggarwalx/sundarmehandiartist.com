@@ -11,9 +11,47 @@
 
 @keyframes pop{from{opacity:0;transform:translateY(30px) scale(.96)}}
 
-@keyframes nailMarqueeLeft{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@-webkit-keyframes nailMarqueeLeft {
+  0% {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    -webkit-transform: translate3d(-50%, 0, 0);
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+@keyframes nailMarqueeLeft {
+  0% {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    -webkit-transform: translate3d(-50%, 0, 0);
+    transform: translate3d(-50%, 0, 0);
+  }
+}
 
-@keyframes nailMarqueeRight{from{transform:translate3d(-50%,0,0)}to{transform:translate3d(0,0,0)}}
+@-webkit-keyframes nailMarqueeRight {
+  0% {
+    -webkit-transform: translate3d(-50%, 0, 0);
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+  }
+}
+@keyframes nailMarqueeRight {
+  0% {
+    -webkit-transform: translate3d(-50%, 0, 0);
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+  }
+}
 
 
 /* Root global rules for Nailspot */
@@ -486,6 +524,8 @@ html:not(.horizontal) .track li{flex:none;min-height:340px}
   margin: clamp(14px, 2vw, 24px) 0 clamp(20px, 2.8vw, 32px);
   user-select: none;
   -webkit-user-select: none;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
 }
 .gallery-marquee::before,
 .gallery-marquee::after {
@@ -517,18 +557,24 @@ html:not(.horizontal) .track li{flex:none;min-height:340px}
   display: flex;
   width: max-content;
   will-change: transform;
+  -webkit-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
-  transform: translate3d(0, 0, 0);
+  -webkit-perspective: 1000px;
+  perspective: 1000px;
+  -webkit-animation: nailMarqueeLeft 50s linear infinite;
   animation: nailMarqueeLeft 50s linear infinite;
   touch-action: pan-y;
 }
 .strip-track.reverse {
+  -webkit-animation: nailMarqueeRight 50s linear infinite;
   animation: nailMarqueeRight 50s linear infinite;
 }
 /* Scope hover pause only to real desktop mouse pointers; touch/mobile never pauses or freezes */
 @media (hover: hover) and (pointer: fine) {
   .strip-wrap:hover .strip-track {
+    -webkit-animation-play-state: paused;
     animation-play-state: paused;
   }
 }
@@ -536,6 +582,7 @@ html:not(.horizontal) .track li{flex:none;min-height:340px}
   .strip-wrap:hover .strip-track,
   .strip-wrap:active .strip-track,
   .strip-track {
+    -webkit-animation-play-state: running !important;
     animation-play-state: running !important;
   }
 }
@@ -746,7 +793,7 @@ html.inertia{scroll-behavior:auto}
 
 @media(prefers-reduced-motion:reduce){
   #progress{display:none}#trust,#book,#finale{border-radius:0!important}
-  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  *:not(.strip-track):not(.strip-track *),*:not(.strip-track)::before,*:not(.strip-track)::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   #loader,#cursor{display:none}
   .w>i{transform:none}.unveil{clip-path:none}.unveil img{transform:none}#story span{opacity:1}
 }
@@ -1019,11 +1066,15 @@ footer .logo .brand-image{width:clamp(130px,15vw,180px);max-height:68px}
     border-radius: 10px !important;
   }
   .strip-track{
+    -webkit-animation: nailMarqueeLeft 35s linear infinite !important;
     animation: nailMarqueeLeft 35s linear infinite !important;
+    -webkit-animation-play-state: running !important;
     animation-play-state: running !important;
   }
   .strip-track.reverse{
+    -webkit-animation: nailMarqueeRight 35s linear infinite !important;
     animation: nailMarqueeRight 35s linear infinite !important;
+    -webkit-animation-play-state: running !important;
     animation-play-state: running !important;
   }
   .filters{
