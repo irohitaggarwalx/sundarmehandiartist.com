@@ -1,3 +1,4 @@
+
 "use client";
 
 import React, { useEffect, useRef } from "react";
@@ -36,7 +37,6 @@ export default function WeddingMemories() {
       const rect = section.getBoundingClientRect();
       const vh = window.innerHeight;
 
-      // If section is completely out of viewport, stop updating DOM styles
       if (rect.bottom < -100 || rect.top > vh + 100) {
         return;
       }
@@ -45,7 +45,6 @@ export default function WeddingMemories() {
       const travelled = Math.min(scrollable, Math.max(0, -rect.top));
       const progress = travelled / scrollable;
 
-      // Only update if progress actually changed
       if (Math.abs(progress - lastProgress) < 0.0005) return;
       lastProgress = progress;
 
@@ -62,7 +61,7 @@ export default function WeddingMemories() {
       }
     };
 
-    // Mobile continuous fluid scroll-driven animation (zero gap, smooth lerp interpolation)
+    // Mobile continuous fluid scroll-driven animation
     let targetX = 0;
     let currentX = 0;
     let isTouching = false;
@@ -116,14 +115,11 @@ export default function WeddingMemories() {
       const rect = section.getBoundingClientRect();
       const vh = window.innerHeight;
 
-      // When section is completely outside of view
       if (rect.bottom < 0 || rect.top > vh) return;
 
       const maxScroll = getMaxScroll();
       if (maxScroll <= 0) return;
 
-      // Start when section enters view (80% of screen height)
-      // Finish when section reaches upper portion so all scenes slide completely
       const startPoint = vh * 0.8;
       const endPoint = 70;
       const totalDistance = Math.max(1, startPoint - endPoint);
@@ -131,7 +127,6 @@ export default function WeddingMemories() {
       let progress = (startPoint - rect.top) / totalDistance;
       progress = Math.max(0, Math.min(1, progress));
 
-      // Strictly clamp targetX to maxScroll so it never scrolls past the last scene
       targetX = Math.min(maxScroll, Math.max(0, progress * maxScroll));
       startLerp();
     };
@@ -152,7 +147,6 @@ export default function WeddingMemories() {
       }
     };
 
-    // Mobile swipe listener: updates progress bar when user swipes with touch
     const onMobileSwipe = () => {
       if (!pin || !progressBar || window.innerWidth > 640) return;
       const maxScroll = getMaxScroll();
@@ -222,7 +216,7 @@ export default function WeddingMemories() {
     <section
       className="memories-story"
       id="wedding-memories"
-      aria-label="Celebrations and occasions"
+      aria-label="Bridal mehndi, wedding celebrations and festive occasions by Sundar Mehandi Artist in Sri Ganganagar"
       ref={sectionRef}
     >
       <div className="memories-story-pin">
